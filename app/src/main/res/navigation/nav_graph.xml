@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.example.lab4.ui.home.HomeFragment"
+        android:label="@string/nav_home">
+        <action android:id="@+id/action_home_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/listFragment"
+        android:name="com.example.lab4.ui.category.ListFragment"
+        android:label="@string/nav_list">
+        <action android:id="@+id/action_list_to_category" app:destination="@id/categoryFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/categoryFragment"
+        android:name="com.example.lab4.ui.category.CategoryFragment"
+        android:label="@string/nav_category">
+        <action android:id="@+id/action_category_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/detailFragment"
+        android:name="com.example.lab4.ui.detail.DetailFragment"
+        android:label="@string/nav_detail" />
+
+    <fragment android:id="@+id/aboutFragment"
+        android:name="com.example.lab4.ui.home.AboutFragment"
+        android:label="@string/nav_about" />
+
+    <fragment android:id="@+id/settingsFragment"
+        android:name="com.example.lab4.ui.home.SettingsFragment"
+        android:label="@string/nav_settings" />
+</navigation>
