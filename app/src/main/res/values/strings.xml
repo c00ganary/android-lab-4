@@ -1,3 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">lab4</string>
+    <string name="app_name">Ижевск и окрестности</string>
+
+    <string name="city_subtitle">Путеводитель по городу</string>
+    <string name="about_title">О приложении</string>
+    <string name="settings_title">Настройки</string>
+
+    <string name="nav_open">Открыть меню</string>
+    <string name="nav_close">Закрыть меню</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_list">Категории</string>
+    <string name="nav_category">Категория</string>
+    <string name="nav_detail">Подробнее</string>
+    <string name="nav_about">О приложении</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_hotels">Отели</string>
+    <string name="category_museums">Музеи</string>
+    <string name="category_entertainment">Развлечения</string>
+
+    <string name="settings_placeholder">Раздел в разработке</string>
+    <string name="about_text" translatable="false">Путеводитель по Ижевску и окрестностям. Лучшие места: рестораны, парки, отели, музеи и развлечения.</string>
+
+    <string name="place_r1_name" translatable="false">Ресторан «Кама»</string>
+    <string name="place_r1_desc" translatable="false">Современная русская кухня с локальными продуктами</string>
+    <string name="place_r1_full" translatable="false">Ресторан с акцентом на локальные продукты и современную подачу. В меню — блюда русской и европейской кухни, сезонные позиции и авторские десерты.</string>
+    <string name="place_r2_name" translatable="false">Кафе «Penthouse»</string>
+    <string name="place_r2_desc" translatable="false">Панорамный ресторан с видом на город</string>
+    <string name="place_r2_full" translatable="false">Ресторан на верхнем этаже с панорамными окнами. Популярное место для ужинов и встреч. В меню — европейская кухня и коктейли.</string>
+    <string name="place_r3_name" translatable="false">Ресторан «Welten»</string>
+    <string name="place_r3_desc" translatable="false">Европейская кухня в современном интерьере</string>
+    <string name="place_r3_full" translatable="false">Стильный ресторан с авторской кухней и продуманным интерьером. Подходит для ужинов и мероприятий.</string>
+    <string name="place_r4_name" translatable="false">Кафе «Traveler’s Coffee»</string>
+    <string name="place_r4_desc" translatable="false">Популярная кофейня с завтраками</string>
+    <string name="place_r4_full" translatable="false">Сеть кофеен с хорошим выбором кофе, завтраков и десертов. Подходит для работы и встреч.</string>
+    <string name="place_r5_name" translatable="false">Пиццерия «Додо Пицца»</string>
+    <string name="place_r5_desc" translatable="false">Известная сеть с быстрой подачей</string>
+    <string name="place_r5_full" translatable="false">Популярная сеть пиццерий с удобным сервисом и разнообразным меню. Хороший вариант для быстрого перекуса.</string>
+
+    <string name="place_p1_name" translatable="false">Парк имени Кирова</string>
+    <string name="place_p1_desc" translatable="false">Главный парк города у пруда</string>
+    <string name="place_p1_full" translatable="false">Большой городской парк с набережной, аттракционами и зонами отдыха. Популярное место для прогулок и мероприятий.</string>
+    <string name="place_p2_name" translatable="false">Набережная Ижевского пруда</string>
+    <string name="place_p2_desc" translatable="false">Современная зона отдыха у воды</string>
+    <string name="place_p2_full" translatable="false">Благоустроенная набережная с велодорожками, кафе и зонами отдыха. Подходит для прогулок и спорта.</string>
+    <string name="place_p3_name" translatable="false">Экопарк «Орловское»</string>
+    <string name="place_p3_desc" translatable="false">Природная зона для отдыха за городом</string>
+    <string name="place_p3_full" translatable="false">Тихое место с лесом и прогулочными маршрутами. Подходит для пикников и отдыха на природе.</string>
+    <string name="place_p4_name" translatable="false">Сквер Победы</string>
+    <string name="place_p4_desc" translatable="false">Мемориальный парк</string>
+    <string name="place_p4_full" translatable="false">Центральный мемориальный сквер с памятниками и аллеями. Используется для прогулок и мероприятий.</string>
+    <string name="place_p5_name" translatable="false">Лесопарк «Русский лес»</string>
+    <string name="place_p5_desc" translatable="false">Популярное место для прогулок</string>
+    <string name="place_p5_full" translatable="false">Большая зелёная зона с тропами и местами для отдыха. Подходит для прогулок и спорта.</string>
+
+    <string name="place_h1_name" translatable="false">Cosmos Izhevsk Hotel</string>
+    <string name="place_h1_desc" translatable="false">Современный отель в центре</string>
+    <string name="place_h1_full" translatable="false">Комфортный отель с современными номерами, рестораном и видом на город. Подходит для деловых поездок.</string>
+    <string name="place_h2_name" translatable="false">Park Inn by Radisson Izhevsk</string>
+    <string name="place_h2_desc" translatable="false">Отель международной сети</string>
+    <string name="place_h2_full" translatable="false">Отель известного бренда с высоким уровнем сервиса. Удобное расположение и развитая инфраструктура.</string>
+    <string name="place_h3_name" translatable="false">AMAKS Центральная</string>
+    <string name="place_h3_desc" translatable="false">Классическая гостиница в центре</string>
+    <string name="place_h3_full" translatable="false">Популярная гостиница с удобным расположением. Подходит для туристов и командировок.</string>
+    <string name="place_h4_name" translatable="false">Хостел «Like»</string>
+    <string name="place_h4_desc" translatable="false">Современный бюджетный вариант</string>
+    <string name="place_h4_full" translatable="false">Недорогой хостел с хорошими условиями и современным дизайном. Подходит для путешественников.</string>
+    <string name="place_h5_name" translatable="false">База отдыха «Лесная»</string>
+    <string name="place_h5_desc" translatable="false">Отдых на природе</string>
+    <string name="place_h5_full" translatable="false">Загородная база с домиками, баней и зонами отдыха. Подходит для уикенда.</string>
+
+    <string name="place_m1_name" translatable="false">Национальный музей Удмуртии</string>
+    <string name="place_m1_desc" translatable="false">Главный музей региона</string>
+    <string name="place_m1_full" translatable="false">Экспозиции по истории и культуре региона, этнография и археология.</string>
+    <string name="place_m2_name" translatable="false">Музей Калашникова</string>
+    <string name="place_m2_desc" translatable="false">Один из самых известных музеев города</string>
+    <string name="place_m2_full" translatable="false">Посвящён истории оружейного дела и личности конструктора.</string>
+    <string name="place_m3_name" translatable="false">Музей изобразительных искусств</string>
+    <string name="place_m3_desc" translatable="false">Художественные коллекции</string>
+    <string name="place_m3_full" translatable="false">Картины, скульптуры и временные выставки современных художников.</string>
+    <string name="place_m4_name" translatable="false">Выставочный центр «Галерея»</string>
+    <string name="place_m4_desc" translatable="false">Современное арт-пространство</string>
+    <string name="place_m4_full" translatable="false">Площадка для выставок, мероприятий и культурных событий.</string>
+    <string name="place_m5_name" translatable="false">Музей истории города</string>
+    <string name="place_m5_desc" translatable="false">История Ижевска</string>
+    <string name="place_m5_full" translatable="false">Экспозиции, посвящённые развитию города и его жителям.</string>
+
+    <string name="place_e1_name" translatable="false">Государственный цирк Удмуртии</string>
+    <string name="place_e1_desc" translatable="false">Крупный цирк с программами</string>
+    <string name="place_e1_full" translatable="false">Современные шоу, гастроли и представления для всей семьи.</string>
+    <string name="place_e2_name" translatable="false">ТРЦ «Талисман»</string>
+    <string name="place_e2_desc" translatable="false">Крупный торгово-развлекательный центр</string>
+    <string name="place_e2_full" translatable="false">Магазины, кинотеатр, фудкорт и развлечения.</string>
+    <string name="place_e3_name" translatable="false">Зоопарк Удмуртии</string>
+    <string name="place_e3_desc" translatable="false">Популярное место для семей</string>
+    <string name="place_e3_full" translatable="false">Большая коллекция животных и современная инфраструктура.</string>
+    <string name="place_e4_name" translatable="false">Кинотеатр «Россия»</string>
+    <string name="place_e4_desc" translatable="false">Один из центральных кинотеатров</string>
+    <string name="place_e4_full" translatable="false">Современные залы и актуальные фильмы.</string>
+    <string name="place_e5_name" translatable="false">Верёвочный парк</string>
+    <string name="place_e5_desc" translatable="false">Активный отдых на природе</string>
+    <string name="place_e5_full" translatable="false">Трассы разной сложности для детей и взрослых.</string>
 </resources>
