@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ижевск и окрестности</string>
+
+    <string name="city_subtitle">Путеводитель по городу</string>
+    <string name="about_title">О приложении</string>
+    <string name="settings_title">Настройки</string>
+
+    <string name="nav_open">Открыть меню</string>
+    <string name="nav_close">Закрыть меню</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_list">Категории</string>
+    <string name="nav_category">Категория</string>
+    <string name="nav_detail">Подробнее</string>
+    <string name="nav_about">О приложении</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_hotels">Отели</string>
+    <string name="category_museums">Музеи</string>
+    <string name="category_entertainment">Развлечения</string>
+
+    <string name="settings_placeholder">Раздел в разработке</string>
+</resources>
